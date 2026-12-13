@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Globe Album · Privacy Policy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0b0e;color:#f6f6f8;font:16px/1.78 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang TC",sans-serif;overflow-wrap:anywhere}body>header,main,footer{width:min(100% - 40px,710px);margin:auto}body>header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:24px 0;border-bottom:1px solid #303036}.brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:.03em}.brand svg{width:30px;height:30px}nav{display:flex;flex-wrap:wrap;gap:4px}a{color:#ffabb0;text-underline-offset:.23em}a:focus-visible{outline:2px solid #fff;outline-offset:3px}nav a{display:inline-flex;align-items:center;color:#cccdd4;font-size:14px;padding:7px 11px;min-height:42px;text-decoration:none;border-radius:8px}nav a:hover,nav a[aria-current]{background:#29292f;color:#fff}article>nav{padding:18px 0 10px;gap:20px}article>nav a{padding:3px 0;border-bottom:2px solid transparent;border-radius:0}article>nav a[aria-current],article>nav a:hover{background:none;color:#fff;border-color:#ff636b}h1{line-height:1.32;font-size:clamp(1.5rem,5vw,2.45rem);margin:28px 0 8px;letter-spacing:-.02em}h2{font-size:1.16rem;line-height:1.5;margin:0 0 10px}p{margin:8px 0 0;color:#cdced6}time,footer{font-size:14px;color:#a5a6af}article{padding-bottom:40px}article>p{margin:18px 0 28px}section{border-top:1px solid #303036;margin-top:24px;padding-top:24px}.contact{padding:21px 23px;background:#1c1c21;border:1px solid #34343b;border-radius:15px}.contact a{display:inline-block}.contact a:hover,a:hover{color:white}footer{border-top:1px solid #303036;border-bottom:0;padding-bottom:36px}html[data-l="zh"] article:not(#zh),html[data-l="en"] article:not(#en),html[data-l="ja"] article:not(#ja){display:none}@media(max-width:540px){body>header{padding:18px 0 12px}h1{margin-top:20px}article>nav{padding-top:12px}nav a{padding-inline:9px}.contact{padding:17px}}@media(prefers-color-scheme:light){body{background:#fafafa;color:#18181b}p,nav a{color:#42424a}a,a:hover,.contact a:hover{color:#a31125}time,footer{color:#5d5d68}section,body>header,footer,.contact{border-color:#dcdce1}.contact,nav a:hover,nav a[aria-current]{background:#eeeef2;color:#141418}article>nav a[aria-current],article>nav a:hover{color:#121216;border-color:#cd1831}a:focus-visible{outline-color:#a31125}}
+</style>
+<script>
+(function(){
+  var requested=new URLSearchParams(location.search).get("lang");
+  var lang=(requested || navigator.language || "en").toLowerCase().split(/[-_]/)[0];
+  if(!["zh","en","ja"].includes(lang)) lang="en";
+  var html=document.documentElement;
+  html.dataset.l=lang;
+  html.lang=lang==="zh"?"zh-Hant":lang;
+  document.addEventListener("DOMContentLoaded",function(){
+    document.title=document.getElementById(lang).querySelector("h1").textContent+" · Globe Album";
+    document.querySelector('[data-option="'+lang+'"]').setAttribute("aria-current","true");
+  });
+})();
+</script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="17" r="13"/><ellipse cx="15" cy="17" rx="6" ry="13"/><path d="M2 17h26M5 9q10 5 20 0M5 25q10-5 20 0"/><circle cx="24" cy="7" r="5.5" stroke="none" fill="#f03643"/></svg>Globe Album</div>
+<nav aria-label="Language"><a data-option="zh" lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh#zh">繁體中文</a><a data-option="en" lang="en" hreflang="en" href="?lang=en#en">English</a><a data-option="ja" lang="ja" hreflang="ja" href="?lang=ja#ja">日本語</a></nav></header>
+<main>
+<article id="en" lang="en">
+<nav><a aria-current="page" href="privacy.html?lang=en#en">Privacy Policy</a><a href="support.html?lang=en#en">Support</a></nav>
+<h1>Privacy Policy</h1>
+<time datetime="2026-12-13">Updated December 13, 2026</time>
+<p>Globe Album works without registration or sign-in. Your photos and travel albums stay on your device. The developer does not run an album cloud service or automatically upload or sync your library.</p>
+<section><h2>Photos, albums and locations</h2><p>The app stores imported and captured photos, albums, captions, dates, coordinates, frame settings, stamps and preferences on your device. It renders frames, reads EXIF dates and GPS coordinates, and calculates distances to landmarks locally.</p><p>The app requests camera, photo or location access when you use the relevant feature. It does not track your location in the background. If a photo has no location, you can enter coordinates or request your current location, which may differ from the capture location. Automatic photo stamps use only the original GPS information preserved in the photo.</p></section>
+<section><h2>Purchases and subscriptions</h2><p>Apple handles purchases, subscriptions, transaction verification and purchase restoration through the App Store and StoreKit. The app reads verified entitlements and renewal status on your device to manage paid access. The developer receives no payment card details. Photos and GPS data are never sent to the purchase service.</p><p>Payment, verification and purchase restoration require internet access. Check Apple’s confirmation screen for pricing, trial eligibility and renewal terms.</p></section>
+<section><h2>External services you choose</h2><p>Opening Google Maps sends the selected coordinates to Google Maps. Saving or sharing an exported image passes the content you choose to the destination app or service. These services handle the information under their own privacy policies.</p></section>
+<section><h2>Support and website visits</h2><p>The app has no advertising or third-party analytics SDKs and does not track you across apps. This site uses GitHub Pages. GitHub logs visitors’ IP addresses for security.</p><p>If you email support, email providers process your address, message and attachments. The developer uses this information to respond and investigate your issue. Please leave out passwords, payment details and unnecessary personal photos.</p></section>
+<section><h2>Retention, deletion and permissions</h2><p>Local records remain until you remove them or delete the app. Delete individual records in photo details and change camera, photo or location access in Settings. Apple’s backup settings govern system backups. Remove exported or shared copies separately at their destination. Restoring purchases cannot recover photos or albums.</p><p>For privacy questions or to request deletion of support correspondence, email us below with the original message date or subject.</p></section>
+<section class="contact"><h2>Contact us</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Privacy">andrewtl2ul3@gmail.com</a></section>
+</article>
+<article id="zh" lang="zh-Hant">
+<nav><a aria-current="page" href="privacy.html?lang=zh#zh">隱私權政策</a><a href="support.html?lang=zh#zh">技術支援</a></nav>
+<h1>隱私權政策</h1>
+<time datetime="2026-12-13">最後更新 2026 年 12 月 13 日</time>
+<p>使用 Globe Album 不必註冊或登入。你的照片和旅程相簿會保存在裝置上。開發者不提供相簿雲端服務，也不會自動上傳或同步你的相簿。</p>
+<section><h2>照片、相簿與地點</h2><p>你匯入或拍攝的照片、相簿、標題、拍攝日期、座標、相框設定、集郵紀錄與偏好設定都儲存在 App 的本機空間。App 在裝置上製作相框、讀取照片的 EXIF 日期與 GPS，並計算與景點的距離。</p><p>App 會在使用相關功能時請求相機、相簿或位置權限，不會在背景持續追蹤位置。若相片沒有地點，你可以手動設定座標或主動取得目前位置。目前位置可能與拍攝地不同。照片自動集郵只會使用保留下來的拍攝 GPS。</p></section>
+<section><h2>購買和訂閱</h2><p>Apple 透過 App Store 與 StoreKit 處理購買、訂閱、交易驗證和恢復購買。App 在裝置上讀取 Apple 驗證的購買與續訂狀態，以確認付費功能。開發者不會取得付款卡資料，也不會將照片或 GPS 傳給購買服務。</p><p>付款、驗證和恢復購買需要連線。價格、試用資格和續訂條件以 Apple 確認畫面為準。</p></section>
+<section><h2>你選擇開啟的外部服務</h2><p>開啟 Google 地圖時，你選取的座標會傳給 Google 地圖。儲存或分享匯出圖片時，只有你選擇的內容會交給指定的 App 或服務。這些服務會依各自的隱私權政策處理資料。</p></section>
+<section><h2>技術支援與網站</h2><p>本 App 沒有廣告或第三方分析 SDK，也不會跨 App 追蹤你。這個網站由 GitHub Pages 提供服務，GitHub 會為了安全記錄訪客的 IP 位址。</p><p>如果你主動寄信，電子郵件服務會處理寄件地址、訊息與附件。開發者使用這些資料回覆及處理問題。請勿附上密碼、付款資料或非必要的私人照片。</p></section>
+<section><h2>保留、刪除與撤回權限</h2><p>本機紀錄會保留到你刪除紀錄或刪除 App。你可以在照片詳情刪除個別紀錄，並在系統「設定」調整相機、照片與位置權限。系統備份由 Apple 的設定管理，另存或分享出去的副本需在目的地刪除。恢復購買不會找回照片或相簿。</p><p>如有隱私問題，或希望刪除曾寄給我們的支援資料，請透過下方信箱聯絡，並註明原信日期或主旨。</p></section>
+<section class="contact"><h2>聯絡我們</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Privacy">andrewtl2ul3@gmail.com</a></section>
+</article>
+<article id="ja" lang="ja">
+<nav><a aria-current="page" href="privacy.html?lang=ja#ja">プライバシーポリシー</a><a href="support.html?lang=ja#ja">サポート</a></nav>
+<h1>プライバシーポリシー</h1>
+<time datetime="2026-12-13">最終更新日 2026年12月13日</time>
+<p>Globe Album は登録やログインなしでご利用いただけます。写真や旅行アルバムは端末内に保存されます。開発者はアルバム用のクラウドサービスを提供しておらず、写真やアルバムを自動でアップロードしたり同期したりすることはありません。</p>
+<section><h2>写真、アルバム、位置情報</h2><p>取り込んだ写真や撮影した写真、アルバム、タイトル、撮影日、位置情報、フレームの設定、スタンプの記録、ユーザー設定は、端末内のアプリの保存領域に保管されます。フレームの合成、写真の EXIF 情報からの撮影日や GPS 座標の取得、観光スポットまでの距離の計算は、すべて端末上で行います。</p><p>カメラ、写真、位置情報へのアクセスは、該当する機能を使うときに求めます。バックグラウンドで位置情報を追跡することはありません。撮影地の情報がない場合は、座標を手入力するか、現在地を取得できます。現在地と撮影地は異なる場合があります。写真からスタンプを自動取得する際は、写真に残っている撮影時の GPS 情報だけを使います。</p></section>
+<section><h2>購入とサブスクリプション</h2><p>購入、サブスクリプション、取引の確認、購入の復元は、Apple が App Store と StoreKit を通じて処理します。アプリは有料機能を提供するため、Apple が確認した購入状況と自動更新の設定を端末上で確認します。開発者がカード情報を受け取ることはありません。写真や GPS 情報を決済サービスに送信することもありません。</p><p>決済、購入の確認、復元にはインターネット接続が必要です。価格、無料トライアルの対象条件、更新条件は Apple の購入確認画面でご確認ください。</p></section>
+<section><h2>外部サービスの利用</h2><p>Google マップを開くと、選択した地点の座標が Google マップに渡されます。画像を保存または共有すると、選択した内容が指定したアプリやサービスに渡されます。各サービスでの取り扱いには、それぞれのプライバシーポリシーが適用されます。</p></section>
+<section><h2>サポートとウェブサイト</h2><p>アプリは広告や第三者のアクセス解析用 SDK を使用せず、他のアプリをまたいで利用者を追跡することもありません。このサイトは GitHub Pages で公開しており、GitHub はセキュリティのために訪問者の IP アドレスを記録します。</p><p>メールでお問い合わせいただくと、送信元のアドレス、本文、添付ファイルはメールサービスを通じて処理されます。開発者はお問い合わせへの回答や問題の調査にこれらの情報を使用します。パスワード、お支払い情報、不要な個人写真は送らないでください。</p></section>
+<section><h2>保存期間、削除、アクセス許可</h2><p>端末内の記録は、個別に削除するかアプリを削除するまで保存されます。写真の詳細画面で記録を削除できます。カメラ、写真、位置情報へのアクセス許可は端末の「設定」で変更できます。システムのバックアップは Apple の設定に従います。書き出した画像や共有したコピーは保存先で別途削除してください。購入を復元しても写真やアルバムは復元されません。</p><p>プライバシーに関するご質問や、お問い合わせメールの削除をご希望の場合は、元のメールの送信日または件名を添えて、下記のメールアドレスまでご連絡ください。</p></section>
+<section class="contact"><h2>お問い合わせ</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Privacy">andrewtl2ul3@gmail.com</a></section>
+</article>
+</main>
+<footer>Globe Album</footer>
+</body>
+</html>
