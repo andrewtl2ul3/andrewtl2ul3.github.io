@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Globe Album · Support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0b0e;color:#f6f6f8;font:16px/1.78 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang TC",sans-serif;overflow-wrap:anywhere}body>header,main,footer{width:min(100% - 40px,710px);margin:auto}body>header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:24px 0;border-bottom:1px solid #303036}.brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:.03em}.brand svg{width:30px;height:30px}nav{display:flex;flex-wrap:wrap;gap:4px}a{color:#ffabb0;text-underline-offset:.23em}a:focus-visible{outline:2px solid #fff;outline-offset:3px}nav a{display:inline-flex;align-items:center;color:#cccdd4;font-size:14px;padding:7px 11px;min-height:42px;text-decoration:none;border-radius:8px}nav a:hover,nav a[aria-current]{background:#29292f;color:#fff}article>nav{padding:18px 0 10px;gap:20px}article>nav a{padding:3px 0;border-bottom:2px solid transparent;border-radius:0}article>nav a[aria-current],article>nav a:hover{background:none;color:#fff;border-color:#ff636b}h1{line-height:1.32;font-size:clamp(1.5rem,5vw,2.45rem);margin:28px 0 8px;letter-spacing:-.02em}h2{font-size:1.16rem;line-height:1.5;margin:0 0 10px}p{margin:8px 0 0;color:#cdced6}time,footer{font-size:14px;color:#a5a6af}article{padding-bottom:40px}article>p{margin:18px 0 28px}section{border-top:1px solid #303036;margin-top:24px;padding-top:24px}.contact{padding:21px 23px;background:#1c1c21;border:1px solid #34343b;border-radius:15px}.contact a{display:inline-block}.contact a:hover,a:hover{color:white}footer{border-top:1px solid #303036;border-bottom:0;padding-bottom:36px}html[data-l="zh"] article:not(#zh),html[data-l="en"] article:not(#en),html[data-l="ja"] article:not(#ja){display:none}@media(max-width:540px){body>header{padding:18px 0 12px}h1{margin-top:20px}article>nav{padding-top:12px}nav a{padding-inline:9px}.contact{padding:17px}}@media(prefers-color-scheme:light){body{background:#fafafa;color:#18181b}p,nav a{color:#42424a}a,a:hover,.contact a:hover{color:#a31125}time,footer{color:#5d5d68}section,body>header,footer,.contact{border-color:#dcdce1}.contact,nav a:hover,nav a[aria-current]{background:#eeeef2;color:#141418}article>nav a[aria-current],article>nav a:hover{color:#121216;border-color:#cd1831}a:focus-visible{outline-color:#a31125}}
+</style>
+<script>
+(function(){
+  var requested=new URLSearchParams(location.search).get("lang");
+  var lang=(requested || navigator.language || "en").toLowerCase().split(/[-_]/)[0];
+  if(!["zh","en","ja"].includes(lang)) lang="en";
+  var html=document.documentElement;
+  html.dataset.l=lang;
+  html.lang=lang==="zh"?"zh-Hant":lang;
+  document.addEventListener("DOMContentLoaded",function(){
+    document.title=document.getElementById(lang).querySelector("h1").textContent+" · Globe Album";
+    document.querySelector('[data-option="'+lang+'"]').setAttribute("aria-current","true");
+  });
+})();
+</script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="17" r="13"/><ellipse cx="15" cy="17" rx="6" ry="13"/><path d="M2 17h26M5 9q10 5 20 0M5 25q10-5 20 0"/><circle cx="24" cy="7" r="5.5" stroke="none" fill="#f03643"/></svg>Globe Album</div>
+<nav aria-label="Language"><a data-option="zh" lang="zh-Hant" hreflang="zh-Hant" href="?lang=zh#zh">繁體中文</a><a data-option="en" lang="en" hreflang="en" href="?lang=en#en">English</a><a data-option="ja" lang="ja" hreflang="ja" href="?lang=ja#ja">日本語</a></nav></header>
+<main>
+<article id="en" lang="en">
+<nav><a href="privacy.html?lang=en#en">Privacy Policy</a><a aria-current="page" href="support.html?lang=en#en">Support</a></nav>
+<h1>Support</h1>
+<time datetime="2026-12-13">Updated December 13, 2026</time>
+<p>When you email us, include your Globe Album version, iPhone or iPad model, system version and the steps that led to the issue. Hide private information in screenshots and leave out passwords and payment details.</p>
+<section class="contact"><h2>Contact us</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Support">andrewtl2ul3@gmail.com</a></section>
+<section><h2>Why is a photo missing its date or location?</h2><p>Screenshots, compression and messaging apps can strip EXIF metadata. Try selecting the original photo. You do not need to share your entire library. If the original has no date or location, you can enter the date and coordinates manually.</p></section>
+<section><h2>How do I correct a location?</h2><p>If your photo has no GPS data, your current location may differ from the place you took it. Check the map pin and adjust the coordinates before saving. Only original capture GPS data counts toward automatic photo stamps.</p></section>
+<section><h2>What works offline?</h2><p>You can browse local albums, use the built-in map and create frames offline. Google Maps, purchases, subscription verification and purchase restoration need a connection. Photos stored only in iCloud may need to download first.</p></section>
+<section><h2>How do I restore purchases on another device?</h2><p>Sign in to the App Store with the Apple Account you used to buy the plan. Open the plans screen in Globe Album and tap Restore Purchases. This restores eligible paid access. Your photos and journeys stay on the original device, so keep copies of your originals and exports.</p></section>
+<section><h2>How do I switch from an annual plan to lifetime access?</h2><p>A lifetime purchase does not cancel your annual subscription. Tap Manage Apple Subscription, select Globe Album and cancel renewal. Confirm that renewal is off before returning to buy lifetime access. The app pauses lifetime purchases while auto-renewal is on or its status cannot be verified.</p></section>
+<section><h2>How do I cancel or ask for a refund?</h2><p>Open Settings, tap your name and select Subscriptions, then Globe Album. Deleting the app does not cancel your subscription. Check the trial and renewal terms shown by Apple. Apple handles refund requests.</p><p><a href="https://reportaproblem.apple.com/" rel="noreferrer">Request a refund from Apple</a></p></section>
+<section><h2>How do I remove data or revoke permissions?</h2><p>Open photo details to delete a record. Change camera, photo and location permissions in Settings. Globe Album does not sync your albums to a developer cloud. Keep copies of important data before deleting the app.</p></section>
+</article>
+<article id="zh" lang="zh-Hant">
+<nav><a href="privacy.html?lang=zh#zh">隱私權政策</a><a aria-current="page" href="support.html?lang=zh#zh">技術支援</a></nav>
+<h1>技術支援</h1>
+<time datetime="2026-12-13">最後更新 2026 年 12 月 13 日</time>
+<p>需要協助時，請提供 Globe Album 版本、iPhone 或 iPad 型號、系統版本及重現問題的步驟。附圖前請遮住私人資訊，無須提供密碼或付款資料。</p>
+<section class="contact"><h2>聯絡我們</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Support">andrewtl2ul3@gmail.com</a></section>
+<section><h2>照片為什麼沒有日期或地點？</h2><p>截圖、壓縮或通訊軟體轉傳可能會移除 EXIF 資訊。請先試著選取原始照片，無須開放整個相簿。若原圖也沒有日期或位置，可以手動輸入日期與座標。</p></section>
+<section><h2>地點和實際拍攝位置不同，怎麼辦？</h2><p>當照片缺少 GPS 資料時，取得的目前位置可能與拍攝地點不同。儲存前請先確認地圖標記，必要時手動更正座標。照片自動集郵只採用原始拍攝 GPS。</p></section>
+<section><h2>哪些功能可以離線使用？</h2><p>你可以離線瀏覽本機相簿、使用內建地圖和製作相框。開啟 Google 地圖、購買、驗證訂閱及恢復購買需要網路。只存在 iCloud 的照片可能要先下載。</p></section>
+<section><h2>換手機後如何恢復購買？</h2><p>使用購買時的 Apple 帳號登入 App Store，在 Globe Album 的方案頁點「恢復購買」。這會恢復有效的付費權益。照片與旅程保存在原裝置，請先保留原始照片與匯出檔。</p></section>
+<section><h2>已訂年費，要如何改成永久買斷？</h2><p>買斷不會自動取消年費。請先點「管理 Apple 訂閱」，選擇 Globe Album 並取消自動續訂。確認已停止續訂後，再回到 App 購買永久版。若仍在續訂或暫時無法確認狀態，App 會暫停買斷。</p></section>
+<section><h2>如何取消訂閱或申請退款？</h2><p>在「設定」點一下你的姓名，再進入「訂閱項目」選擇 Globe Album。刪除 App 不會取消訂閱。試用與續訂條件依 Apple 顯示為準。退款申請由 Apple 處理。</p><p><a href="https://reportaproblem.apple.com/" rel="noreferrer">向 Apple 申請退款</a></p></section>
+<section><h2>如何刪除資料或撤回權限？</h2><p>打開照片詳情即可刪除該筆紀錄。相機、照片和定位權限可在系統「設定」中調整。App 沒有相簿雲端同步，刪除 App 前請先備份重要資料。</p></section>
+</article>
+<article id="ja" lang="ja">
+<nav><a href="privacy.html?lang=ja#ja">プライバシーポリシー</a><a aria-current="page" href="support.html?lang=ja#ja">サポート</a></nav>
+<h1>サポート</h1>
+<time datetime="2026-12-13">最終更新日 2026年12月13日</time>
+<p>お問い合わせの際は、Globe Album のバージョン、iPhone または iPad の機種、OS のバージョン、問題が発生したときの操作手順をお知らせください。スクリーンショットの個人情報は隠し、パスワードやお支払い情報は送らないでください。</p>
+<section class="contact"><h2>お問い合わせ</h2><a href="mailto:andrewtl2ul3@gmail.com?subject=Globe%20Album%20Support">andrewtl2ul3@gmail.com</a></section>
+<section><h2>写真に撮影日や撮影地が表示されません</h2><p>スクリーンショットの作成、画像の圧縮、メッセージアプリでの送信によって、EXIF 情報が失われる場合があります。まずは元の写真を選択してください。写真ライブラリ全体へのアクセスを許可する必要はありません。元の写真にも情報がない場合は、日付と座標を手入力できます。</p></section>
+<section><h2>表示された場所が撮影地と違います</h2><p>写真に GPS 情報がない場合、取得した現在地と撮影地が異なることがあります。保存前に地図上のピンを確認し、必要に応じて座標を修正してください。スタンプの自動取得には、撮影時の GPS 情報のみが使われます。</p></section>
+<section><h2>オフラインでも使えますか？</h2><p>端末内のアルバムの閲覧、内蔵地図の表示、フレームの作成はオフラインでもできます。Google マップの利用、購入、サブスクリプションの確認、購入の復元にはインターネット接続が必要です。iCloud にのみ保存されている写真は、先にダウンロードが必要な場合があります。</p></section>
+<section><h2>機種変更後に購入を復元するには？</h2><p>購入時と同じ Apple Account で App Store にサインインし、Globe Album のプラン画面で「購入を復元」をタップしてください。有効な有料プランを再び利用できます。写真や旅行の記録は元の端末に保存されているため、元の写真や書き出した画像は別途保管してください。</p></section>
+<section><h2>年間プランから買い切り版に切り替えるには？</h2><p>買い切り版を購入しても、年間プランは自動では解約されません。「Apple のサブスクリプションを管理」をタップし、Globe Album を選んで自動更新を停止してください。更新が停止したことを確認してから、アプリに戻って買い切り版を購入してください。自動更新が有効な場合や更新状況を確認できない場合は、買い切り版の購入が一時的に制限されます。</p></section>
+<section><h2>解約や返金の手続きはどこでできますか？</h2><p>端末の「設定」で自分の名前をタップし、「サブスクリプション」から Globe Album を選択します。アプリを削除しても解約にはなりません。無料トライアルや更新の条件は Apple の画面でご確認ください。返金の申請は Apple が受け付けます。</p><p><a href="https://reportaproblem.apple.com/" rel="noreferrer">Apple に返金をリクエストする</a></p></section>
+<section><h2>記録の削除やアクセス許可の変更方法は？</h2><p>写真の詳細画面から個別の記録を削除できます。カメラ、写真、位置情報へのアクセス許可は端末の「設定」で変更できます。アルバムのクラウド同期機能はないため、アプリを削除する前に大切なデータをバックアップしてください。</p></section>
+</article>
+</main>
+<footer>Globe Album</footer>
+</body>
+</html>
