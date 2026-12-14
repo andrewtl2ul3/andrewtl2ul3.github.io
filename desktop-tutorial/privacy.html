@@ -15,6 +15,7 @@
   var requested=new URLSearchParams(location.search).get("lang");
   var lang=(requested || navigator.language || "en").toLowerCase().split(/[-_]/)[0];
   if(!["zh","en","ja"].includes(lang)) lang="en";
+  location.replace("https://globealbum.github.io/privacy/?lang="+lang);
   var html=document.documentElement;
   html.dataset.l=lang;
   html.lang=lang==="zh"?"zh-Hant":lang;
